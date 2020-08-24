@@ -1,4 +1,3 @@
-Welcome to the Theia-Release wiki!
 ## This is the repository for installation files
 
 ### The installation file can be downloaded from the this page
